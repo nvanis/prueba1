@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="formato.xsl"?>
+<biblioteca>
+    <libro id="libro1">
+        <titulo>El Señor de los Anillos</titulo>
+        <autor>J.R.R. Tolkien</autor>
+        <anio>1954</anio>
+        <paginas>1178</paginas>
+        <sinopsis>Un humilde hobbit recibe la épica misión de viajar al Monte del Destino para destruir un anillo oscuro y peligroso.</sinopsis>
+    </libro>
+    <libro id="libro2">
+        <titulo>1984</titulo>
+        <autor>George Orwell</autor>
+        <anio>1949</anio>
+        <paginas>328</paginas>
+        <sinopsis>En una sociedad totalitaria y vigilada por el Gran Hermano, un oficinista comienza a rebelarse en secreto contra el sistema.</sinopsis>
+    </libro>
+    <libro id="libro3">
+        <titulo>Dune</titulo>
+        <autor>Frank Herbert</autor>
+        <anio>1965</anio>
+        <paginas>412</paginas>
+        <sinopsis>Intrigas políticas y supervivencia en Arrakis, un planeta desértico que es la única fuente de la sustancia más valiosa del universo.</sinopsis>
+    </libro>
+</biblioteca>
